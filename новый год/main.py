@@ -1,9 +1,9 @@
 import pygame
-import snowman
+import Sheep
 
 win = pygame.display.set_mode((1000, 1000))
-scene = [snowman.Snowman(500, 500, win),
-         snowman.Snowman(200, 500, win)]
+scene = [Sheep.Sheep(500, 500, win),
+         Sheep.Sheep(200, 500, win)]
 
 
 run = True
