@@ -1,9 +1,11 @@
 import pygame
 import snowman
+from file import Rat
 
 win = pygame.display.set_mode((1000, 1000))
 scene = [snowman.Snowman(500, 750, win),
-         snowman.Snowman(200, 750, win)]
+         snowman.Snowman(200, 750, win),
+         Rat(300, 750, win),]
 
 
 run = True
