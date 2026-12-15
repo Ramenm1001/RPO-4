@@ -4,7 +4,6 @@ class Rat:
         self.x = x
         self.y = y
         self.win = win
-
         self.direct = "right"
 
     def draw(self):
