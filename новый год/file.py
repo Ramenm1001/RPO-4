@@ -6,6 +6,7 @@ class Rat:
         self.win = win
         self.direct = "right"
 
+
     def draw(self):
         #pygame.draw.rect(self.win, (255,255,255), (self.x, self.y, 50, 50))
         #pygame.draw.ellipse(self.win, (255,255,255), (self.x, self.y, 50, 50))
