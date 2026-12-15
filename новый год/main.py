@@ -8,11 +8,6 @@ import сhristmas_tree
 win = pygame.display.set_mode((1000, 1000))
 scene = [snowman.Snowman(500, 750, win),
          snowman.Snowman(200, 750, win),
-         Rat(300, 750, win),
-         snowman.Snowman(500, 500, win),
-         QuantumSnowman(400, 650, win),
-         snowman.Snowman(500, 750, win),
-         snowman.Snowman(200, 750, win),
          snowman.Snowman(500, 750, win),
          snowman.Snowman(200, 750, win),
          сhristmas_tree.Tree(200, 755, win),
@@ -20,6 +15,8 @@ scene = [snowman.Snowman(500, 750, win),
          QuantumSnowman(700, 526, win),
          snowman.Snowman(200, 750, win),
          Verity(100, 150, win)]
+         QuantumSnowman(700, 526, win)
+         ]
 
 
 run = True
