@@ -1,9 +1,11 @@
 import pygame
 import snowman
+from kley import Verity
 
 win = pygame.display.set_mode((1000, 1000))
 scene = [snowman.Snowman(500, 750, win),
-         snowman.Snowman(200, 750, win)]
+         snowman.Snowman(200, 750, win),
+         Verity(100, 150, win)]
 
 
 run = True
