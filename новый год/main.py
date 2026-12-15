@@ -16,9 +16,8 @@ scene = [snowman.Snowman(500, 750, win),
          QuantumSnowman(700, 526, win),
          snowman.Snowman(200, 750, win),
          Verity(100, 150, win),
-         QuantumSnowman(700, 526, win)
-         ]
-scene = [Sheep.Sheep(500, 500, win),
+         QuantumSnowman(700, 526, win),
+         Sheep.Sheep(500, 500, win),
          Sheep.Sheep(200, 500, win)]
 
 
