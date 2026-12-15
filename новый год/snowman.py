@@ -6,9 +6,11 @@ class Snowman:
         self.win = win
 
     def draw(self):
-        pygame.draw.rect(self.win, (255,255,255), (self.x, self.y, 50, 50))
-        pygame.draw.ellipse(self.win, (255,255,255), (self.x, self.y, 50, 50))
+        #pygame.draw.rect(self.win, (255,255,255), (self.x, self.y, 50, 50))
+        #pygame.draw.ellipse(self.win, (255,255,255), (self.x, self.y, 50, 50))
         pygame.draw.circle(self.win, (255,255,255), (self.x, self.y), 5)
+        pygame.draw.circle(self.win, (255, 255, 255), (self.x, self.y+10), 7)
+        pygame.draw.circle(self.win, (255, 255, 255), (self.x, self.y+20), 10)
 
     def move(self):
         pass
