@@ -1,9 +1,10 @@
 import pygame
 import snowman
+from quantumSnowMan import QuantumSnowman
 
 win = pygame.display.set_mode((1000, 1000))
 scene = [snowman.Snowman(500, 500, win),
-         snowman.Snowman(200, 500, win)]
+         QuantumSnowman(400, 650, win)]
 
 
 run = True
