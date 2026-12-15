@@ -17,7 +17,7 @@ scene = [snowman.Snowman(500, 750, win),
          snowman.Snowman(200, 750, win),
          сhristmas_tree.Tree(200, 755, win),
          сhristmas_tree.Tree(550, 755, win),
-         QuantumSnowman(700, 526, win)]
+         QuantumSnowman(700, 526, win),
          snowman.Snowman(200, 750, win),
          Verity(100, 150, win)]
 
