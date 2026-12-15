@@ -1,9 +1,11 @@
 import pygame
 import snowman
-
+import сhristmas_tree
 win = pygame.display.set_mode((1000, 1000))
 scene = [snowman.Snowman(500, 750, win),
-         snowman.Snowman(200, 750, win)]
+         snowman.Snowman(200, 750, win),
+         сhristmas_tree.Tree(200, 755, win),
+         сhristmas_tree.Tree(550, 755, win),]
 
 
 run = True
